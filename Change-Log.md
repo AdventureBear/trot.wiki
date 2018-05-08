@@ -1,3 +1,6 @@
+v2.0.0
+* updated PropTypes import for compatibility with React 16/ES6 since PropTypes is no longer packaged with React. The project must install `npm prop-types` in order to use PropTypes in their projects. Because this is technically a breaking change with previous versions, major versioning updated. 
+
 v1.1.1
 * nest will nest newly created children within the parents render() function
 * css flag (-s)now requires an explicit "Y" or "y" to create the file. 
